@@ -44,7 +44,6 @@ Run the model:
 
 python train_model.py
 
-## Author
-Abhay Kumar
+## Author ##
+Arun Gangwar
 
-⭐ If you like this project, give it a star on GitHub.
